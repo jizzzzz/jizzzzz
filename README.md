@@ -24,6 +24,10 @@ Control a Raspberry Pi from a Windows PC: keyboard, mouse, gestures, clipboard t
 - **Raspberry Pi:** `pilink` daemon, CLI, tray icon, settings window and panel button
 - **Encrypted transport** over UDP and TCP port 4260
 
+**Site and docs:** [jizzzzz.github.io/PiRemote](https://jizzzzz.github.io/PiRemote/) ·
+**Source:** [pilink](https://github.com/jizzzzz/pilink) (Pi) and
+[pi-remote-windows](https://github.com/jizzzzz/pi-remote-windows) (Windows)
+
 **[⬇ Download the latest release](https://github.com/jizzzzz/PiRemote/releases/latest)**
 
 ---
