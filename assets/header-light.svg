@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
+<title id="t">jizzzzz</title>
+<desc id="d">Embedded firmware, Raspberry Pi tools and self-hosted software.</desc>
+<style>
+  .trace{stroke-dasharray:14 520;animation:run 5.5s linear infinite}
+  .t2{animation-delay:-1.8s}.t3{animation-delay:-3.6s}.t4{animation-delay:-2.7s}
+  .led{animation:blink 2.4s ease-in-out infinite}
+  .cur{animation:cur 1.1s steps(1) infinite}
+  @keyframes run{from{stroke-dashoffset:534}to{stroke-dashoffset:0}}
+  @keyframes blink{0%,100%{opacity:.35}50%{opacity:1}}
+  @keyframes cur{0%,100%{opacity:1}50%{opacity:0}}
+  @media (prefers-reduced-motion: reduce){.trace,.led,.cur{animation:none}.trace{stroke-dasharray:none;opacity:.5}}
+</style>
+<defs>
+ <pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#eef1f4" stroke-width="1"/></pattern>
+ <linearGradient id="fade" x1="0" x2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".45" stop-color="#ffffff" stop-opacity=".92"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+ <clipPath id="r"><rect width="1200" height="300" rx="16"/></clipPath>
+</defs>
+<g clip-path="url(#r)">
+<rect width="1200" height="300" fill="#ffffff"/>
+<rect width="1200" height="300" fill="url(#g)"/>
+<path d="M 1200 70 H 1040 L 1010 100 H 960" fill="none" stroke="#d0d7de" stroke-width="2"/><path d="M 1200 150 H 1080 L 1060 130 H 960" fill="none" stroke="#d0d7de" stroke-width="2"/><path d="M 1200 230 H 1050 L 1020 200 H 960" fill="none" stroke="#d0d7de" stroke-width="2"/><path d="M 640 300 V 260 L 680 220 H 790" fill="none" stroke="#d0d7de" stroke-width="2"/><path d="M 640 0 V 40 L 680 80 H 790" fill="none" stroke="#d0d7de" stroke-width="2"/><path class="trace t1" d="M 1200 70 H 1040 L 1010 100 H 960" fill="none" stroke="#c51a4a" stroke-width="2.5" stroke-linecap="round"/><path class="trace t2" d="M 1200 150 H 1080 L 1060 130 H 960" fill="none" stroke="#1b7f72" stroke-width="2.5" stroke-linecap="round"/><path class="trace t3" d="M 1200 230 H 1050 L 1020 200 H 960" fill="none" stroke="#c51a4a" stroke-width="2.5" stroke-linecap="round"/><path class="trace t4" d="M 640 300 V 260 L 680 220 H 790" fill="none" stroke="#1b7f72" stroke-width="2.5" stroke-linecap="round"/><path class="trace t1" d="M 640 0 V 40 L 680 80 H 790" fill="none" stroke="#c51a4a" stroke-width="2.5" stroke-linecap="round"/><circle cx="960" cy="100" r="4" fill="#ffffff" stroke="#d0d7de" stroke-width="2"/><circle cx="960" cy="130" r="4" fill="#ffffff" stroke="#d0d7de" stroke-width="2"/><circle cx="960" cy="200" r="4" fill="#ffffff" stroke="#d0d7de" stroke-width="2"/><circle cx="790" cy="220" r="4" fill="#ffffff" stroke="#d0d7de" stroke-width="2"/><circle cx="790" cy="80" r="4" fill="#ffffff" stroke="#d0d7de" stroke-width="2"/>
+<rect x="796" y="80" width="158" height="146" rx="12" fill="#f6f8fa" stroke="#d0d7de" stroke-width="2"/>
+<rect x="782" y="104" width="14" height="6" rx="1.5" fill="#d0d7de"/><rect x="954" y="104" width="14" height="6" rx="1.5" fill="#d0d7de"/><rect x="816" y="66" width="6" height="14" rx="1.5" fill="#d0d7de"/><rect x="816" y="226" width="6" height="14" rx="1.5" fill="#d0d7de"/><rect x="782" y="123" width="14" height="6" rx="1.5" fill="#d0d7de"/><rect x="954" y="123" width="14" height="6" rx="1.5" fill="#d0d7de"/><rect x="840" y="66" width="6" height="14" rx="1.5" fill="#d0d7de"/><rect x="840" y="226" width="6" height="14" rx="1.5" fill="#d0d7de"/><rect x="782" y="142" width="14" height="6" rx="1.5" fill="#d0d7de"/><rect x="954" y="142" width="14" height="6" rx="1.5" fill="#d0d7de"/><rect x="864" y="66" width="6" height="14" rx="1.5" fill="#d0d7de"/><rect x="864" y="226" width="6" height="14" rx="1.5" fill="#d0d7de"/><rect x="782" y="161" width="14" height="6" rx="1.5" fill="#d0d7de"/><rect x="954" y="161" width="14" height="6" rx="1.5" fill="#d0d7de"/><rect x="888" y="66" width="6" height="14" rx="1.5" fill="#d0d7de"/><rect x="888" y="226" width="6" height="14" rx="1.5" fill="#d0d7de"/><rect x="782" y="180" width="14" height="6" rx="1.5" fill="#d0d7de"/><rect x="954" y="180" width="14" height="6" rx="1.5" fill="#d0d7de"/><rect x="912" y="66" width="6" height="14" rx="1.5" fill="#d0d7de"/><rect x="912" y="226" width="6" height="14" rx="1.5" fill="#d0d7de"/><rect x="782" y="199" width="14" height="6" rx="1.5" fill="#d0d7de"/><rect x="954" y="199" width="14" height="6" rx="1.5" fill="#d0d7de"/><rect x="936" y="66" width="6" height="14" rx="1.5" fill="#d0d7de"/><rect x="936" y="226" width="6" height="14" rx="1.5" fill="#d0d7de"/>
+<circle cx="816" cy="100" r="4" fill="#59636e" opacity=".6"/>
+<text x="875" y="150" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="20" font-weight="700" fill="#1f2328">fw</text>
+<text x="875" y="176" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#59636e">0x4A1F</text>
+<circle class="led" cx="932" cy="206" r="5" fill="#1b7f72"/>
+<rect width="760" height="300" fill="url(#fade)"/>
+<rect x="0" y="0" width="6" height="300" fill="#c51a4a"/>
+<text x="64" y="92" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="16" fill="#1b7f72">$ whoami</text>
+<text x="62" y="158" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="64" font-weight="800" fill="#1f2328" letter-spacing="-1">jizzzzz<tspan class="cur" fill="#c51a4a">_</tspan></text>
+<text x="64" y="200" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="22" fill="#59636e">Embedded firmware · Raspberry Pi tools · self-hosted software</text>
+<g font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="14" font-weight="600">
+ <rect x="64" y="226" width="104" height="30" rx="15" fill="none" stroke="#c51a4a"/><text x="116" y="246" text-anchor="middle" fill="#c51a4a">firmware</text>
+ <rect x="178" y="226" width="130" height="30" rx="15" fill="none" stroke="#1b7f72"/><text x="243" y="246" text-anchor="middle" fill="#1b7f72">raspberry pi</text>
+ <rect x="318" y="226" width="118" height="30" rx="15" fill="none" stroke="#59636e"/><text x="377" y="246" text-anchor="middle" fill="#59636e">self-hosted</text>
+</g>
+</g>
+<rect x=".5" y=".5" width="1199" height="299" rx="16" fill="none" stroke="#d0d7de"/>
+</svg>

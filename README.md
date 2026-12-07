@@ -1,61 +1,63 @@
-<div align="center">
+<a href="https://github.com/jizzzzz/PiRemote">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
+    <img alt="jizzzzz: embedded firmware, Raspberry Pi tools and self-hosted software" src="assets/header-dark.svg" width="100%">
+  </picture>
+</a>
 
-# Hi, I'm jizzzzz 👋
+<p align="center">
+  <a href="https://github.com/jizzzzz/PiRemote/releases/latest"><img alt="Latest Pi Remote release" src="https://img.shields.io/github/v/release/jizzzzz/PiRemote?label=Pi%20Remote&style=for-the-badge&color=c51a4a&logo=raspberrypi&logoColor=white"></a>
+  <a href="https://jizzzzz.github.io/PiRemote/"><img alt="Pi Remote website" src="https://img.shields.io/badge/website-docs-1b7f72?style=for-the-badge&logo=githubpages&logoColor=white"></a>
+  <a href="https://github.com/jizzzzz/PiRemote/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/jizzzzz/PiRemote?style=for-the-badge&logo=github&label=stars&color=30363d"></a>
+</p>
 
-**Embedded firmware · Raspberry Pi tools · self-hosted software**
-
-[![PiRemote release](https://img.shields.io/github/v/release/jizzzzz/PiRemote?label=PiRemote&style=flat-square&color=c51a4a&logo=raspberrypi&logoColor=white)](https://github.com/jizzzzz/PiRemote/releases/latest)
-[![Followers](https://img.shields.io/github/followers/jizzzzz?style=flat-square&logo=github)](https://github.com/jizzzzz?tab=followers)
-
-</div>
-
-I write firmware that talks to hardware, plus the small tools that make that work easier to test and use.
+I write firmware that talks to hardware, and the small tools that make that hardware easier to test and use.
 I like simple systems, real measurements and automation that asks before it acts.
 
----
+## 🚀 Featured: Pi Remote
 
-## 🚀 Featured project
+<a href="https://github.com/jizzzzz/PiRemote">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/piremote-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/piremote-light.svg">
+    <img alt="Pi Remote: control a Raspberry Pi from a Windows PC over one encrypted PiLink connection" src="assets/piremote-dark.svg" width="100%">
+  </picture>
+</a>
 
-### [Pi Remote](https://github.com/jizzzzz/PiRemote) · `v3.1.0`
+**Share one keyboard and mouse between a Windows PC and a Raspberry Pi.** It's a lightweight, open-source
+alternative to Synergy, Barrier and Input Leap, built for the Pi and for Wayland.
 
-Control a Raspberry Pi from a Windows PC: keyboard, mouse, gestures, clipboard text and files.
+- 🖱️ **Move the mouse off the edge of your PC screen** and it carries on onto the Pi. The keyboard follows.
+- 📋 **Clipboard text and files** go both ways. Touchpad **gestures** run Pi actions.
+- 🔒 **Encrypted and paired:** one link on UDP/TCP 4260, with no VNC, no fixed IP and no cloud account.
+- 🪟 **Windows tray app** with a per-user installer: **no admin rights needed**.
+- 🍓 **Raspberry Pi side:** the `pilink` user service, a CLI, a tray icon and a settings window. Works on any Linux box with `uinput`.
 
-- **Windows:** tray app and per-user installer. **No admin rights needed.**
-- **Raspberry Pi:** `pilink` daemon, CLI, tray icon, settings window and panel button
-- **Encrypted transport** over UDP and TCP port 4260
+<p>
+  <a href="https://github.com/jizzzzz/PiRemote/releases/latest"><b>⬇ Download</b></a> ·
+  <a href="https://jizzzzz.github.io/PiRemote/"><b>📖 Docs</b></a> ·
+  <a href="https://github.com/jizzzzz/pilink"><b>🍓 Pi source</b></a> ·
+  <a href="https://github.com/jizzzzz/pi-remote-windows"><b>🪟 Windows source</b></a>
+</p>
 
-**Site and docs:** [jizzzzz.github.io/PiRemote](https://jizzzzz.github.io/PiRemote/) ·
-**Source:** [pilink](https://github.com/jizzzzz/pilink) (Pi) and
-[pi-remote-windows](https://github.com/jizzzzz/pi-remote-windows) (Windows)
+> If Pi Remote saves you a second keyboard, a ⭐ on the [repo](https://github.com/jizzzzz/PiRemote) helps other Pi users find it.
 
-**[⬇ Download the latest release](https://github.com/jizzzzz/PiRemote/releases/latest)**
+## 🔧 Also building
 
----
+| | Project | What it is | Stack |
+| :-: | --- | --- | --- |
+| 🧠 | **Office** | Self-hosted AI workspace with a Linux desktop client and a private host console | Python · Shell · systemd |
+| 📡 | **BLE peripheral** | Bluetooth LE peripheral firmware with GATT services on Zephyr RTOS | C · Zephyr · CMake |
+| 🔬 | **Embedded experiments** | Firmware on nRF54L15, ESP32, RP2040, STM32 and AVR boards | C · C++ · PlatformIO |
 
-## 🔧 Also building (private)
-
-| Project | What it is | Stack |
-| --- | --- | --- |
-| **Office** | Self-hosted AI workspace with a Linux desktop client and a private host console | Python · Shell · systemd |
-| **BLE peripheral** | Bluetooth LE peripheral firmware with GATT services on Zephyr RTOS | C · Zephyr · CMake |
-| **Embedded experiments** | Firmware on nRF54L15, ESP32, RP2040, STM32 and AVR boards | C · C++ · PlatformIO |
-
-These repos are private for now. They'll appear here once they're ready to share.
-
----
+<sub>These are private for now. They'll be published here once they're ready to share.</sub>
 
 ## 🧰 Toolbox
 
-![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Shell](https://img.shields.io/badge/Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
-![Zephyr](https://img.shields.io/badge/Zephyr-AF2B83?style=flat-square&logo=zephyrproject&logoColor=white)
-![PlatformIO](https://img.shields.io/badge/PlatformIO-F5822A?style=flat-square&logo=platformio&logoColor=white)
-![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-C51A4A?style=flat-square&logo=raspberrypi&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Windows](https://img.shields.io/badge/Windows-0078D4?style=flat-square&logo=windows&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+| Firmware | Pi & Linux | Tooling |
+| --- | --- | --- |
+| ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![Zephyr](https://img.shields.io/badge/Zephyr-AF2B83?style=flat-square&logo=zephyrproject&logoColor=white) ![PlatformIO](https://img.shields.io/badge/PlatformIO-F5822A?style=flat-square&logo=platformio&logoColor=white) | ![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-C51A4A?style=flat-square&logo=raspberrypi&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Shell](https://img.shields.io/badge/Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=white) | ![Windows](https://img.shields.io/badge/Windows-0078D4?style=flat-square&logo=windows&logoColor=white) ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) |
 
 ## 🧭 How I work
 
@@ -64,6 +66,6 @@ These repos are private for now. They'll appear here once they're ready to share
 - **Measure, don't guess.** Real numbers only, no made-up benchmarks.
 - **Keep it small.** Simple self-hosted tools beat another subscription.
 
----
-
-<div align="center"><sub>Firmware, tools and automation, built one verified step at a time.</sub></div>
+<p align="center">
+  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=jizzzzz&style=flat-square&color=c51a4a&label=profile+views">
+</p>
