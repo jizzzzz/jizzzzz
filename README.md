@@ -43,6 +43,24 @@ alternative to Synergy, Barrier and Input Leap, built for the Pi and for Wayland
 
 > If Pi Remote saves you a second keyboard, a ⭐ on the [repo](https://github.com/jizzzzz/PiRemote) helps other Pi users find it.
 
+## 🍽️ Restaurant Manager
+
+<a href="https://github.com/jizzzzz/restaurant-manager">
+  <img alt="Restaurant Manager: taking an order, splitting the payment, bills, day closing and reports" src="https://raw.githubusercontent.com/jizzzzz/restaurant-manager/main/docs/demo.gif" width="100%">
+</a>
+
+**Offline POS, KOT, GST bills, expenses and profit reports for Indian restaurants.** One PC, no internet,
+no subscription. Python + Qt 6, on Windows, Linux and Raspberry Pi.
+
+- 🧾 Tax invoices with CGST/SGST, numbered per financial year, on 58/80 mm thermal printers or A4.
+- 🛵 Dine-in, takeaway, delivery and Swiggy/Zomato orders (GST under section 9(5) handled).
+- 📊 Day closing with a cash count, profit and GST reports, and Excel export for the accountant.
+
+<p>
+  <a href="https://github.com/jizzzzz/restaurant-manager/releases/latest"><b>⬇ Download</b></a> ·
+  <a href="https://github.com/jizzzzz/restaurant-manager#readme"><b>📖 README</b></a>
+</p>
+
 ## 🔧 Also building
 
 | | Project | What it is | Stack |
