@@ -28,20 +28,20 @@ I like simple systems, real measurements and automation that asks before it acts
 **Share one keyboard and mouse between a Windows PC and a Raspberry Pi.** It's a lightweight, open-source
 alternative to Synergy, Barrier and Input Leap, built for the Pi and for Wayland.
 
-- 🖱️ **Move the mouse off the edge of your PC screen** and it carries on onto the Pi. The keyboard follows.
-- 📋 **Clipboard text and files** go both ways. Touchpad **gestures** run Pi actions.
-- 🔒 **Encrypted and paired:** one link on UDP/TCP 4260, with no VNC, no fixed IP and no cloud account.
-- 🪟 **Windows tray app** with a per-user installer: **no admin rights needed**.
-- 🍓 **Raspberry Pi side:** the `pilink` user service, a CLI, a tray icon and a settings window. Works on any Linux box with `uinput`.
+- <img src="assets/icons/mouse.svg" width="18" height="18" alt=""> **Move the mouse off the edge of your PC screen** and it carries on onto the Pi. The keyboard follows.
+- <img src="assets/icons/clipboard.svg" width="18" height="18" alt=""> **Clipboard text and files** go both ways. Touchpad **gestures** run Pi actions.
+- <img src="assets/icons/lock.svg" width="18" height="18" alt=""> **Encrypted and paired:** one link on UDP/TCP 4260, with no VNC, no fixed IP and no cloud account.
+- <img src="assets/icons/window.svg" width="18" height="18" alt=""> **Windows tray app** with a per-user installer: **no admin rights needed**.
+- <img src="assets/icons/raspberry.svg" width="18" height="18" alt=""> **Raspberry Pi side:** the `pilink` user service, a CLI, a tray icon and a settings window. Works on any Linux box with `uinput`.
 
 <p>
-  <a href="https://github.com/jizzzzz/PiRemote/releases/latest"><b>⬇ Download</b></a> ·
-  <a href="https://jizzzzz.github.io/PiRemote/"><b>📖 Docs</b></a> ·
-  <a href="https://github.com/jizzzzz/pilink"><b>🍓 Pi source</b></a> ·
-  <a href="https://github.com/jizzzzz/pi-remote-windows"><b>🪟 Windows source</b></a>
+  <a href="https://github.com/jizzzzz/PiRemote/releases/latest"><b><img src="assets/icons/download.svg" width="18" height="18" alt=""> Download</b></a> ·
+  <a href="https://jizzzzz.github.io/PiRemote/"><b><img src="assets/icons/book.svg" width="18" height="18" alt=""> Docs</b></a> ·
+  <a href="https://github.com/jizzzzz/pilink"><b><img src="assets/icons/raspberry.svg" width="18" height="18" alt=""> Pi source</b></a> ·
+  <a href="https://github.com/jizzzzz/pi-remote-windows"><b><img src="assets/icons/window.svg" width="18" height="18" alt=""> Windows source</b></a>
 </p>
 
-> If Pi Remote saves you a second keyboard, a ⭐ on the [repo](https://github.com/jizzzzz/PiRemote) helps other Pi users find it.
+> If Pi Remote saves you a second keyboard, a <img src="assets/icons/star.svg" width="16" height="16" alt=""> star on the [repo](https://github.com/jizzzzz/PiRemote) helps other Pi users find it.
 
 ## <img src="assets/icons/battery.svg" width="28" height="28" alt=""> BMS Bench
 
@@ -52,15 +52,15 @@ alternative to Synergy, Barrier and Input Leap, built for the Pi and for Wayland
 **Open-source battery monitor for the Raspberry Pi.** Reads BMS / fuel-gauge chips directly over I²C, or
 telemetry from a microcontroller over UART or Bluetooth LE.
 
-- 📈 Live cards per battery, history charts, charge / discharge events and alerts.
-- 🔬 Energy, round-trip efficiency, DC resistance, capacity and time-to-full estimates.
-- 💾 Long sessions recorded with crash recovery; replay them later. Try it without hardware using the demo session.
-- 🛣️ Next: any number of battery packs and support for any I²C BMS chip ([roadmap](https://github.com/jizzzzz/bms-bench/blob/main/docs/ROADMAP.md)).
+- <img src="assets/icons/chart.svg" width="18" height="18" alt=""> Live cards per battery, history charts, charge / discharge events and alerts.
+- <img src="assets/icons/microscope.svg" width="18" height="18" alt=""> Energy, round-trip efficiency, DC resistance, capacity and time-to-full estimates.
+- <img src="assets/icons/disk.svg" width="18" height="18" alt=""> Long sessions recorded with crash recovery; replay them later. Try it without hardware using the demo session.
+- <img src="assets/icons/road.svg" width="18" height="18" alt=""> Next: any number of battery packs and support for any I²C BMS chip ([roadmap](https://github.com/jizzzzz/bms-bench/blob/main/docs/ROADMAP.md)).
 
 <p>
-  <a href="https://github.com/jizzzzz/bms-bench/releases/latest"><b>⬇ Release</b></a> ·
-  <a href="https://github.com/jizzzzz/bms-bench#readme"><b>📖 README</b></a> ·
-  <a href="https://github.com/jizzzzz/bms-bench/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22"><b>🙋 Good first issues</b></a>
+  <a href="https://github.com/jizzzzz/bms-bench/releases/latest"><b><img src="assets/icons/download.svg" width="18" height="18" alt=""> Release</b></a> ·
+  <a href="https://github.com/jizzzzz/bms-bench#readme"><b><img src="assets/icons/book.svg" width="18" height="18" alt=""> README</b></a> ·
+  <a href="https://github.com/jizzzzz/bms-bench/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22"><b><img src="assets/icons/hand.svg" width="18" height="18" alt=""> Good first issues</b></a>
 </p>
 
 ## <img src="assets/icons/plate.svg" width="28" height="28" alt=""> Restaurant Manager
@@ -72,22 +72,22 @@ telemetry from a microcontroller over UART or Bluetooth LE.
 **Offline POS, KOT, GST bills, expenses and profit reports for Indian restaurants.** One PC, no internet,
 no subscription. Python + Qt 6, on Windows, Linux and Raspberry Pi.
 
-- 🧾 Tax invoices with CGST/SGST, numbered per financial year, on 58/80 mm thermal printers or A4.
-- 🛵 Dine-in, takeaway, delivery and Swiggy/Zomato orders (GST under section 9(5) handled).
-- 📊 Day closing with a cash count, profit and GST reports, and Excel export for the accountant.
+- <img src="assets/icons/receipt.svg" width="18" height="18" alt=""> Tax invoices with CGST/SGST, numbered per financial year, on 58/80 mm thermal printers or A4.
+- <img src="assets/icons/scooter.svg" width="18" height="18" alt=""> Dine-in, takeaway, delivery and Swiggy/Zomato orders (GST under section 9(5) handled).
+- <img src="assets/icons/bars.svg" width="18" height="18" alt=""> Day closing with a cash count, profit and GST reports, and Excel export for the accountant.
 
 <p>
-  <a href="https://github.com/jizzzzz/restaurant-manager/releases/latest"><b>⬇ Download</b></a> ·
-  <a href="https://github.com/jizzzzz/restaurant-manager#readme"><b>📖 README</b></a>
+  <a href="https://github.com/jizzzzz/restaurant-manager/releases/latest"><b><img src="assets/icons/download.svg" width="18" height="18" alt=""> Download</b></a> ·
+  <a href="https://github.com/jizzzzz/restaurant-manager#readme"><b><img src="assets/icons/book.svg" width="18" height="18" alt=""> README</b></a>
 </p>
 
 ## <img src="assets/icons/wrench.svg" width="28" height="28" alt=""> Also building
 
 | | Project | What it is | Stack |
 | :-: | --- | --- | --- |
-| 🧠 | **Office** | Self-hosted AI workspace with a Linux desktop client and a private host console | Python · Shell · systemd |
-| 📡 | **BLE peripheral** | Bluetooth LE peripheral firmware with GATT services on Zephyr RTOS | C · Zephyr · CMake |
-| 🔬 | **Embedded experiments** | Firmware on nRF54L15, ESP32, RP2040, STM32 and AVR boards | C · C++ · PlatformIO |
+| <img src="assets/icons/brain.svg" width="24" height="24" alt=""> | **Office** | Self-hosted AI workspace with a Linux desktop client and a private host console | Python · Shell · systemd |
+| <img src="assets/icons/antenna.svg" width="24" height="24" alt=""> | **BLE peripheral** | Bluetooth LE peripheral firmware with GATT services on Zephyr RTOS | C · Zephyr · CMake |
+| <img src="assets/icons/microscope.svg" width="24" height="24" alt=""> | **Embedded experiments** | Firmware on nRF54L15, ESP32, RP2040, STM32 and AVR boards | C · C++ · PlatformIO |
 
 <sub>These are private for now. They'll be published here once they're ready to share.</sub>
 
