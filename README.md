@@ -61,6 +61,26 @@ no subscription. Python + Qt 6, on Windows, Linux and Raspberry Pi.
   <a href="https://github.com/jizzzzz/restaurant-manager#readme"><b>📖 README</b></a>
 </p>
 
+## 🔋 BMS Bench
+
+<a href="https://github.com/jizzzzz/bms-bench">
+  <img alt="BMS Bench: two battery cells through discharge, rest and CC-CV charge" src="https://raw.githubusercontent.com/jizzzzz/bms-bench/main/docs/images/dark-history.png" width="100%">
+</a>
+
+**Open-source battery monitor for the Raspberry Pi.** Reads BMS / fuel-gauge chips directly over I²C, or
+telemetry from a microcontroller over UART or Bluetooth LE.
+
+- 📈 Live cards per battery, history charts, charge / discharge events and alerts.
+- 🔬 Energy, round-trip efficiency, DC resistance, capacity and time-to-full estimates.
+- 💾 Long sessions recorded with crash recovery; replay them later. Try it without hardware using the demo session.
+- 🛣️ Next: any number of battery packs and support for any I²C BMS chip ([roadmap](https://github.com/jizzzzz/bms-bench/blob/main/docs/ROADMAP.md)).
+
+<p>
+  <a href="https://github.com/jizzzzz/bms-bench/releases/latest"><b>⬇ Release</b></a> ·
+  <a href="https://github.com/jizzzzz/bms-bench#readme"><b>📖 README</b></a> ·
+  <a href="https://github.com/jizzzzz/bms-bench/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22"><b>🙋 Good first issues</b></a>
+</p>
+
 ## 🔧 Also building
 
 | | Project | What it is | Stack |
