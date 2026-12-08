@@ -15,7 +15,7 @@
 I write firmware that talks to hardware, and the small tools that make that hardware easier to test and use.
 I like simple systems, real measurements and automation that asks before it acts.
 
-## 🚀 Featured: Pi Remote
+## <img src="assets/icons/rocket.svg" width="28" height="28" alt=""> Featured: Pi Remote
 
 <a href="https://github.com/jizzzzz/PiRemote">
   <picture>
@@ -43,7 +43,7 @@ alternative to Synergy, Barrier and Input Leap, built for the Pi and for Wayland
 
 > If Pi Remote saves you a second keyboard, a ⭐ on the [repo](https://github.com/jizzzzz/PiRemote) helps other Pi users find it.
 
-## 🔋 BMS Bench
+## <img src="assets/icons/battery.svg" width="28" height="28" alt=""> BMS Bench
 
 <a href="https://github.com/jizzzzz/bms-bench">
   <img alt="BMS Bench: two battery cells through discharge, rest and CC-CV charge" src="https://raw.githubusercontent.com/jizzzzz/bms-bench/main/docs/images/dark-history.png" width="100%">
@@ -63,7 +63,7 @@ telemetry from a microcontroller over UART or Bluetooth LE.
   <a href="https://github.com/jizzzzz/bms-bench/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22"><b>🙋 Good first issues</b></a>
 </p>
 
-## 🍽️ Restaurant Manager
+## <img src="assets/icons/plate.svg" width="28" height="28" alt=""> Restaurant Manager
 
 <a href="https://github.com/jizzzzz/restaurant-manager">
   <img alt="Restaurant Manager: taking an order, splitting the payment, bills, day closing and reports" src="https://raw.githubusercontent.com/jizzzzz/restaurant-manager/main/docs/demo.gif" width="100%">
@@ -81,7 +81,7 @@ no subscription. Python + Qt 6, on Windows, Linux and Raspberry Pi.
   <a href="https://github.com/jizzzzz/restaurant-manager#readme"><b>📖 README</b></a>
 </p>
 
-## 🔧 Also building
+## <img src="assets/icons/wrench.svg" width="28" height="28" alt=""> Also building
 
 | | Project | What it is | Stack |
 | :-: | --- | --- | --- |
@@ -91,13 +91,13 @@ no subscription. Python + Qt 6, on Windows, Linux and Raspberry Pi.
 
 <sub>These are private for now. They'll be published here once they're ready to share.</sub>
 
-## 🧰 Toolbox
+## <img src="assets/icons/toolbox.svg" width="28" height="28" alt=""> Toolbox
 
 | Firmware | Pi & Linux | Tooling |
 | --- | --- | --- |
 | ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![Zephyr](https://img.shields.io/badge/Zephyr-AF2B83?style=flat-square&logo=zephyrproject&logoColor=white) ![PlatformIO](https://img.shields.io/badge/PlatformIO-F5822A?style=flat-square&logo=platformio&logoColor=white) | ![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-C51A4A?style=flat-square&logo=raspberrypi&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Shell](https://img.shields.io/badge/Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=white) | ![Windows](https://img.shields.io/badge/Windows-0078D4?style=flat-square&logo=windows&logoColor=white) ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) |
 
-## 🧭 How I work
+## <img src="assets/icons/compass.svg" width="28" height="28" alt=""> How I work
 
 - **Plan first.** No change goes in until the plan is approved.
 - **Build in CI.** Heavy toolchains run in CI, not on an old laptop.
