@@ -38,7 +38,8 @@ alternative to Synergy, Barrier and Input Leap, built for the Pi and for Wayland
   <a href="https://github.com/jizzzzz/PiRemote/releases/latest"><b><img src="assets/icons/download.svg" width="18" height="18" alt=""> Download</b></a> ·
   <a href="https://jizzzzz.github.io/PiRemote/"><b><img src="assets/icons/book.svg" width="18" height="18" alt=""> Docs</b></a> ·
   <a href="https://github.com/jizzzzz/pilink"><b><img src="assets/icons/raspberry.svg" width="18" height="18" alt=""> Pi source</b></a> ·
-  <a href="https://github.com/jizzzzz/pi-remote-windows"><b><img src="assets/icons/window.svg" width="18" height="18" alt=""> Windows source</b></a>
+  <a href="https://github.com/jizzzzz/pi-remote-windows"><b><img src="assets/icons/window.svg" width="18" height="18" alt=""> Windows source</b></a> ·
+  <a href="https://jizzzzz.github.io/2026/12/10/windows-keyboard-mouse-on-a-raspberry-pi-under-wayland.html"><b><img src="assets/icons/book.svg" width="18" height="18" alt=""> How it works</b></a>
 </p>
 
 > If Pi Remote saves you a second keyboard, a <img src="assets/icons/star.svg" width="16" height="16" alt=""> star on the [repo](https://github.com/jizzzzz/PiRemote) helps other Pi users find it.
