@@ -81,6 +81,19 @@ no subscription. Python + Qt 6, on Windows, Linux and Raspberry Pi.
   <a href="https://github.com/jizzzzz/restaurant-manager#readme"><b><img src="assets/icons/book.svg" width="18" height="18" alt=""> README</b></a>
 </p>
 
+## <img src="assets/icons/microscope.svg" width="28" height="28" alt=""> Open-source contributions
+
+Bugs I found, fixed and tested in projects other people depend on:
+
+| Project | Fix | Status |
+| --- | --- | --- |
+| [Zephyr RTOS](https://github.com/zephyrproject-rtos/zephyr) | [ZMS: a write after a power cut no longer programs over torn data](https://github.com/zephyrproject-rtos/zephyr/pull/128922) (silent data loss on NOR flash) | ![PR status](https://img.shields.io/github/pulls/detail/state/zephyrproject-rtos/zephyr/128922?style=flat-square&label=) |
+| [Eclipse ThreadX LevelX](https://github.com/eclipse-threadx/levelx) | [NAND: no data loss after a reset during a block copy](https://github.com/eclipse-threadx/levelx/pull/106), with a power-cut regression test | ![PR status](https://img.shields.io/github/pulls/detail/state/eclipse-threadx/levelx/106?style=flat-square&label=) |
+| [Analog Devices MSDK](https://github.com/analogdevicesinc/msdk) | [MAX32657: CRC driver builds again](https://github.com/analogdevicesinc/msdk/pull/1665) | ![PR status](https://img.shields.io/github/pulls/detail/state/analogdevicesinc/msdk/1665?style=flat-square&label=) |
+| [Raspberry Pi pplug-power](https://github.com/raspberrypi-ui/pplug-power) / [libfm](https://github.com/raspberrypi-ui/libfm) | Panel crash backport for Bookworm; libfm `Schemes=` crash fix | [#7](https://github.com/raspberrypi-ui/pplug-power/pull/7) closed (Bookworm gets security fixes only; fixed upstream on Trixie) · [#3](https://github.com/raspberrypi-ui/libfm/pull/3) ![PR status](https://img.shields.io/github/pulls/detail/state/raspberrypi-ui/libfm/3?style=flat-square&label=) |
+
+Write-up: [Cut the power at every flash write](https://jizzzzz.github.io/2026/12/10/cut-the-power-at-every-flash-write.html), how one test found data-loss bugs in two flash stores.
+
 ## <img src="assets/icons/wrench.svg" width="28" height="28" alt=""> Also building
 
 | | Project | What it is | Stack |
