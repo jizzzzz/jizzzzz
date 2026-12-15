@@ -70,6 +70,24 @@ Selected fixes for projects I use and rely on. Status badges update with each pr
   <a href="https://github.com/jizzzzz/bms-bench/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22"><b><img src="assets/icons/hand.svg" width="18" height="18" alt=""> Good first issues</b></a>
 </p>
 
+## <img src="assets/icons/wrench.svg" width="28" height="28" alt=""> SWD Flasher
+
+<a href="https://github.com/jizzzzz/swd-flasher">
+  <img alt="SWD Flasher: firmware, connection and flash controls with live output" src="https://raw.githubusercontent.com/jizzzzz/swd-flasher/main/docs/gui.png" width="100%">
+</a>
+
+**Flash an nRF54L15 from a Raspberry Pi's GPIO pins: three wires, no J-Link.** Desktop app and command line tool on OpenOCD.
+
+- Flash, verify, identify, mass erase and reset, with a log for every run.
+- Keeps retrying until a sleeping chip wakes, then flashes it.
+- Releases the GPIO pins after every run, even after errors or Stop.
+
+<p>
+  <a href="https://github.com/jizzzzz/swd-flasher/releases/latest"><b><img src="assets/icons/download.svg" width="18" height="18" alt=""> Release</b></a> ·
+  <a href="https://github.com/jizzzzz/swd-flasher#readme"><b><img src="assets/icons/book.svg" width="18" height="18" alt=""> README</b></a> ·
+  <a href="https://github.com/jizzzzz/swd-flasher/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22"><b><img src="assets/icons/hand.svg" width="18" height="18" alt=""> Good first issues</b></a>
+</p>
+
 ## <img src="assets/icons/plate.svg" width="28" height="28" alt=""> Restaurant Manager
 
 <a href="https://github.com/jizzzzz/restaurant-manager">
