@@ -101,8 +101,11 @@ Selected fixes for projects I use and rely on. Status badges update with each pr
 
 <p>
   <a href="https://github.com/jizzzzz/restaurant-manager/releases/latest"><b><img src="assets/icons/download.svg" width="18" height="18" alt=""> Download</b></a> ·
-  <a href="https://github.com/jizzzzz/restaurant-manager#readme"><b><img src="assets/icons/book.svg" width="18" height="18" alt=""> README</b></a>
+  <a href="https://github.com/jizzzzz/restaurant-manager#readme"><b><img src="assets/icons/book.svg" width="18" height="18" alt=""> README</b></a> ·
+  <a href="https://github.com/jizzzzz/restaurant-manager/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22"><b><img src="assets/icons/hand.svg" width="18" height="18" alt=""> Good first issues</b></a>
 </p>
+
+**Want to contribute?** Every project above has tests that run without hardware, an `AGENTS.md` for people and AI coding agents, and [open issues labelled good first issue or help wanted](https://github.com/issues?q=is%3Aopen+is%3Aissue+user%3Ajizzzzz+label%3A%22good+first+issue%22%2C%22help+wanted%22) that say which files to touch and when the work is done. Hardware test reports count too.
 
 **Tools:** C · C++ · Zephyr · PlatformIO · Python · Raspberry Pi · Linux · Windows · C# · GitHub Actions
 
